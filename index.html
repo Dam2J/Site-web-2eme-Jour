@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2ème Jour — Management, Accompagnement & Coaching</title>
+  <meta name="description" content="2ème Jour accompagne les managers, les jeunes professionnels et les associations avec des solutions concrètes pour débloquer les situations humaines et managériales.">
+  <meta name="theme-color" content="#2B1E5C">
+  <meta property="og:title" content="2ème Jour — Déclic Management, Pro & Assos">
+  <meta property="og:description" content="Un appui expert pour débloquer les situations managériales et humaines. En 30 minutes, repartez avec un plan d'action clair.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%232B1E5C'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='18' font-weight='bold' fill='%23F28C3E'%3E2%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <img src="img/logo-dark.png" alt="2ème Jour" width="140" height="60">
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#entreprises">Entreprises</a>
+        <a href="#associations">Associations</a>
+        <a href="#methode">Méthode</a>
+        <a href="#apropos">À propos</a>
+        <a href="#temoignages">Témoignages</a>
+        <a href="#" class="nav-cta" onclick="openModal(); return false;">Prendre contact</a>
+      </div>
+      <a href="#" class="nav-mobile-cta" onclick="openModal(); return false;" aria-label="Prendre contact">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="container hero-content">
+      <h1>
+        Débloquez les situations humaines
+        <span>au moment où elles se posent.</span>
+      </h1>
+      <p class="hero-subtitle">
+        Un appui expert, rapide et confidentiel pour les managers, les jeunes professionnels et les associations. En 30&nbsp;minutes, repartez avec un plan d'action clair.
+      </p>
+      <div class="hero-buttons">
+        <a href="#" class="btn btn-primary" onclick="openModal(); return false;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Prendre contact
+        </a>
+        <a href="#entreprises" class="btn btn-secondary">
+          Découvrir les offres
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+    <svg class="hero-sunrise" viewBox="0 0 400 400" fill="none">
+      <circle cx="200" cy="260" r="140" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="60"/>
+      <path d="M 60 260 A 140 140 0 0 1 340 260" fill="none" stroke="#E8523F" stroke-width="20" opacity="0.3"/>
+      <path d="M 80 260 A 120 120 0 0 1 320 260" fill="none" stroke="#F28C3E" stroke-width="18" opacity="0.25"/>
+      <path d="M 100 260 A 100 100 0 0 1 300 260" fill="none" stroke="#F7CE46" stroke-width="16" opacity="0.2"/>
+      <line x1="80" y1="290" x2="320" y2="290" stroke="#B8E4F0" stroke-width="8" opacity="0.15"/>
+      <line x1="90" y1="310" x2="310" y2="310" stroke="#5DC3E0" stroke-width="8" opacity="0.12"/>
+      <line x1="100" y1="330" x2="300" y2="330" stroke="#2C8FBF" stroke-width="8" opacity="0.1"/>
+    </svg>
+  </section>
+
+  <!-- ===== STATS BAR ===== -->
+  <div class="stats-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <div class="stat-number orange">23%</div>
+          <div class="stat-label">des salariés réellement engagés dans leur travail</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-1">
+          <div class="stat-number red">70%</div>
+          <div class="stat-label">de la baisse d'engagement liée au management</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-2">
+          <div class="stat-number blue">30 à 50%</div>
+          <div class="stat-label">du temps d'un manager sur la gestion humaine</div>
+        </div>
+      </div>
+      <p class="stat-source">Source : Gallup 2025</p>
+    </div>
+  </div>
+
+  <!-- ===== ENTREPRISES ===== -->
+  <section class="section-enterprise" id="entreprises">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label orange">Pour les entreprises</span>
+        <h2>Deux solutions pour vos enjeux terrain</h2>
+        <p>Sécurisez vos décisions managériales et facilitez l'intégration de vos jeunes recrues, avec un appui expert issu de 12&nbsp;ans d'expérience en grands groupes.</p>
+      </div>
+
+      <div class="enterprise-cards">
+        <!-- Déclic Management -->
+        <div class="glass-card orange-accent reveal">
+          <div class="card-icon orange">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <span class="card-tag orange">Managers & Dirigeants</span>
+          <h3>Déclic Management</h3>
+          <p class="card-desc">Un appel de 30 minutes — rapide, simple, concret et confidentiel — pour débloquer n'importe quelle problématique humaine en management. Basé sur plus de 12&nbsp;ans d'expérience à encadrer des équipes de 3 à 350 personnes.</p>
+          <ul class="feature-list">
+            <li><span class="check orange">✓</span>Lecture managériale de la situation</li>
+            <li><span class="check orange">✓</span>Décision clarifiée</li>
+            <li><span class="check orange">✓</span>Bonne posture relationnelle</li>
+            <li><span class="check orange">✓</span>Quoi dire et comment le dire</li>
+            <li><span class="check orange">✓</span>Plan d'action immédiatement applicable</li>
+          </ul>
+          <div class="card-format">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            30 min · Téléphone ou visio · Confidentiel
+          </div>
+          <a href="#" class="card-link orange" onclick="openModal(); return false;">
+            Prendre rendez-vous
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+
+        <!-- Déclic Pro -->
+        <div class="glass-card yellow-accent reveal reveal-delay-1">
+          <div class="card-icon yellow">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
+          <span class="card-tag yellow">Jeunes talents</span>
+          <h3>Déclic Pro</h3>
+          <p class="card-desc">Ateliers courts pour apprentis, stagiaires et jeunes salariés. Les jeunes générations arrivent avec l'expérience personnelle de la gestion de conflits, mais pas la posture professionnelle. Plus de 50&nbsp;ateliers menés en CFA, du niveau IUT à école d'ingénieur.</p>
+          <ul class="feature-list">
+            <li><span class="check yellow">✓</span>Codes de communication en entreprise</li>
+            <li><span class="check yellow">✓</span>Gestion des émotions au travail</li>
+            <li><span class="check yellow">✓</span>Posture professionnelle adaptée</li>
+            <li><span class="check yellow">✓</span>Mises en situation concrètes du terrain</li>
+            <li><span class="check yellow">✓</span>Résolution constructive de problèmes</li>
+          </ul>
+          <div class="card-format">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            1h à 3h30 · En entreprise · 1 à 12 participants
+          </div>
+          <a href="#" class="card-link yellow" onclick="openModal(); return false;">
+            En savoir plus
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ASSOCIATIONS ===== -->
+  <section class="section-assos" id="associations">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label blue">Pour les associations</span>
+        <h2>Déclic Assos</h2>
+        <p>Un appui expert en 30&nbsp;minutes pour apaiser, clarifier et faire avancer les situations humaines au sein de votre structure.</p>
+      </div>
+
+      <div class="assos-layout">
+        <div class="assos-text reveal">
+          <p>La vitalité d'une association repose sur la qualité des relations entre les personnes&nbsp;: bénévoles, salariés, administrateurs, partenaires.</p>
+          <p>Or ces relations sont souvent mises à l'épreuve. Beaucoup de responsables associatifs doivent prendre des décisions humaines délicates sans soutien extérieur rapide.</p>
+          <p>Déclic Assos propose un espace court, confidentiel et concret pour prendre du recul et agir sereinement — sans le jargon du management, avec le respect des valeurs associatives.</p>
+
+          <div class="assos-situations">
+            <div class="situation-chip"><span class="dot"></span>Relations bénévoles / salariés</div>
+            <div class="situation-chip"><span class="dot"></span>Motivation des bénévoles</div>
+            <div class="situation-chip"><span class="dot"></span>Gestion de tensions</div>
+            <div class="situation-chip"><span class="dot"></span>Structuration et délégation</div>
+            <div class="situation-chip"><span class="dot"></span>Communication interne</div>
+            <div class="situation-chip"><span class="dot"></span>Incarner les valeurs</div>
+            <div class="situation-chip"><span class="dot"></span>Régulation des émotions</div>
+            <div class="situation-chip"><span class="dot"></span>Répartition de la charge</div>
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-1">
+          <div class="assos-experience">
+            <h4>Expérience associative et sociale</h4>
+            <div class="exp-item">
+              <div class="exp-icon">🎵</div>
+              <div>
+                <strong>Président d'école de musique — 4 ans</strong><br>
+                <span>Coordination bénévoles / salariés, animation des instances, décisions collectives</span>
+              </div>
+            </div>
+            <div class="exp-item">
+              <div class="exp-icon">📮</div>
+              <div>
+                <strong>La Poste — Contexte syndical fort</strong><br>
+                <span>Approche constructive du dialogue et de l'organisation en milieu sensible</span>
+              </div>
+            </div>
+            <div class="exp-item">
+              <div class="exp-icon">🤝</div>
+              <div>
+                <strong>Direction d'entreprise engagée</strong><br>
+                <span>Pédagogie, communication positive, engagement citoyen, égalité femmes-hommes</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="assos-result" style="margin-top:1.5rem;">
+            <h4 style="font-size:0.85rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:var(--aqua);margin-bottom:1rem;">En 30 minutes, vous repartez avec</h4>
+            <ul class="feature-list">
+              <li><span class="check blue">✓</span>Une lecture apaisée de la situation humaine</li>
+              <li><span class="check blue">✓</span>Des repères pour décider et agir</li>
+              <li><span class="check blue">✓</span>Des mots justes pour communiquer</li>
+              <li><span class="check blue">✓</span>Un plan d'action immédiatement applicable</li>
+            </ul>
+            <div class="card-format" style="margin-top:1rem;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              30 min · Téléphone ou visio · Confidentiel
+            </div>
+            <a href="#" class="card-link blue" onclick="openModal(); return false;" style="margin-top:1rem;">
+              Prendre rendez-vous
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== METHODE ===== -->
+  <section class="how-it-works" id="methode">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label orange">La méthode</span>
+        <h2>Simple, rapide, efficace</h2>
+        <p>Un format pensé pour les gens pressés qui ont besoin de résultats concrets.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step reveal">
+          <div class="step-number">1</div>
+          <h4>Vous contactez</h4>
+          <p>Par WhatsApp ou email, décrivez brièvement votre situation.</p>
+        </div>
+        <div class="step reveal reveal-delay-1">
+          <div class="step-number">2</div>
+          <h4>Rendez-vous rapide</h4>
+          <p>Un créneau est fixé sous 24h, par téléphone ou visio.</p>
+        </div>
+        <div class="step reveal reveal-delay-2">
+          <div class="step-number">3</div>
+          <h4>30 min de déclic</h4>
+          <p>Analyse, clarification et plan d'action concret.</p>
+        </div>
+        <div class="step reveal reveal-delay-3">
+          <div class="step-number">4</div>
+          <h4>Vous agissez</h4>
+          <p>Les bons mots, la bonne posture, un plan clair.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="apropos">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label orange">À propos</span>
+        <h2>Une approche pragmatique et humaine</h2>
+      </div>
+
+      <!-- Damien profile -->
+      <div class="about-profile reveal">
+        <div class="about-photo">
+          <img src="img/damien.jpg" alt="Damien Joulain" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="about-photo-placeholder">DJ</div>
+        </div>
+        <div class="about-profile-text">
+          <h3>Damien Joulain</h3>
+          <p class="about-role">Fondateur de 2ème Jour</p>
+          <p>Manager expérimenté — plus de 12&nbsp;ans au sein du groupe La Poste, encadrement d'équipes de 3 à 350&nbsp;personnes en milieu à forte représentation syndicale. 6&nbsp;ans d'accompagnement de managers avec une approche concrète, issue du terrain.</p>
+        </div>
+      </div>
+
+      <!-- Stats compact -->
+      <div class="about-stats-row reveal">
+        <div class="about-stat-compact">
+          <strong>12+</strong><span>ans d'expérience</span>
+        </div>
+        <div class="about-stat-compact">
+          <strong>350</strong><span>personnes encadrées</span>
+        </div>
+        <div class="about-stat-compact">
+          <strong>50+</strong><span>ateliers menés</span>
+        </div>
+        <div class="about-stat-compact">
+          <strong>6</strong><span>ans d'accompagnement</span>
+        </div>
+      </div>
+
+      <!-- Approach -->
+      <div class="about-approach reveal">
+        <p>2ème Jour, c'est la conviction que chaque situation managériale complexe peut trouver une issue claire et respectueuse — à condition d'avoir le bon regard, au bon moment.</p>
+        <div class="about-values">
+          <div class="value-item">
+            <div class="value-icon">🎯</div>
+            <div><h4>Concret</h4><p>Actions applicables immédiatement</p></div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">🤝</div>
+            <div><h4>Confidentiel</h4><p>Invisible pour l'équipe</p></div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">⚡</div>
+            <div><h4>Rapide</h4><p>30 minutes suffisent</p></div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">🌊</div>
+            <div><h4>Bienveillant</h4><p>Respect des personnes et valeurs</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials" id="temoignages">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label orange">Témoignages</span>
+        <h2>Ce qu'ils en disent</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-quote">Grâce à l'accompagnement de 2ème Jour, les compétences de mes collaborateurs se révèlent pour une meilleure santé de mon entreprise. Leur compréhension des différentes personnalités à manager est juste, l'accompagnement managérial est efficace &amp; bienveillant&nbsp;!</div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">C</div>
+            <div><div class="testimonial-name">Céline</div><div class="testimonial-role">Dirigeante · Service</div></div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-1">
+          <div class="testimonial-quote">Un boost de confiance qui rassure et libère l'esprit… et libère du temps&nbsp;!</div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">M</div>
+            <div><div class="testimonial-name">Magalie</div><div class="testimonial-role">Dirigeante · Agroalimentaire</div></div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-2">
+          <div class="testimonial-quote">Un dispositif simple qui sécurise nos managers au bon moment.</div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">A</div>
+            <div><div class="testimonial-name">Antoine</div><div class="testimonial-role">DRH · Logistique</div></div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-3">
+          <div class="testimonial-quote">Un coup de pouce concret et une formule qui colle parfaitement au besoin. Après ma prise de fonction, j'ai pu prendre ma place avec confiance.</div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">A</div>
+            <div><div class="testimonial-name">Anne</div><div class="testimonial-role">Manager · Santé</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROLONGEMENTS / EXTRAS ===== -->
+  <section class="extras" id="extras">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label orange">Prolongements possibles</span>
+        <h2>Aller plus loin si besoin</h2>
+        <p>Lorsqu'une situation dépasse le cadre d'un échange court, des accompagnements complémentaires sont possibles.</p>
+      </div>
+      <div class="extras-grid">
+        <div class="extra-chip reveal">
+          <div class="extra-icon">📋</div>
+          <div><h4>Formations</h4><p>Ateliers ciblés pour managers</p></div>
+        </div>
+        <div class="extra-chip reveal reveal-delay-1">
+          <div class="extra-icon">🧭</div>
+          <div><h4>Coaching</h4><p>Accompagnement individuel</p></div>
+        </div>
+        <div class="extra-chip reveal reveal-delay-2">
+          <div class="extra-icon">🔧</div>
+          <div><h4>Sur-mesure</h4><p>Interventions d'équipe adaptées</p></div>
+        </div>
+        <div class="extra-chip reveal reveal-delay-3">
+          <div class="extra-icon">📐</div>
+          <div><h4>Organigramme</h4><p>Appui organisationnel ponctuel</p></div>
+        </div>
+        <div class="extra-chip reveal reveal-delay-4">
+          <div class="extra-icon">🚀</div>
+          <div><h4>Gestion de projet</h4><p>Management de transition</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta-section" id="contact">
+    <div class="container">
+      <div class="cta-box reveal">
+        <h2>Prêt à débloquer la situation&nbsp;?</h2>
+        <p>Prenez contact en 30 secondes. Damien vous répond rapidement pour fixer un créneau adapté à votre urgence.</p>
+        <div class="cta-buttons">
+          <a href="#" class="btn btn-whatsapp" onclick="openModal(); return false;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp
+          </a>
+          <a href="mailto:damien@2emejour.fr?subject=Prise de contact - 2ème Jour" class="btn btn-email-dark">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            Envoyer un email
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-info">
+          <a href="#" class="footer-logo"><img src="img/logo-dark.png" alt="2ème Jour" width="120" height="50"></a>
+          <p>Damien Joulain · 06 88 03 51 21</p>
+          <p>damien@2emejour.fr</p>
+        </div>
+        <div class="footer-links">
+          <a href="#entreprises">Entreprises</a>
+          <a href="#associations">Associations</a>
+          <a href="#methode">Méthode</a>
+          <a href="#apropos">À propos</a>
+          <a href="#" onclick="openModal(); return false;">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 2ème Jour. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== MODAL ===== -->
+  <div class="modal-overlay" id="contactModal" onclick="closeModal(event)">
+    <div class="modal" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal()" aria-label="Fermer">✕</button>
+      <h3>Prenons contact</h3>
+      <p>Choisissez le moyen qui vous convient. Damien vous répond rapidement.</p>
+      <div class="modal-options">
+        <a href="https://wa.me/33688035121?text=Bonjour%20Damien%2C%20je%20souhaiterais%20en%20savoir%20plus%20sur%20vos%20accompagnements." class="modal-option whatsapp" target="_blank" rel="noopener">
+          <div class="modal-option-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </div>
+          <div class="modal-option-text">
+            <h4>WhatsApp</h4>
+            <span>Réponse rapide · 06 88 03 51 21</span>
+          </div>
+        </a>
+        <a href="mailto:damien@2emejour.fr?subject=Prise de contact - 2ème Jour&body=Bonjour Damien,%0A%0AJe souhaiterais en savoir plus sur vos accompagnements.%0A%0ACordialement," class="modal-option email">
+          <div class="modal-option-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div class="modal-option-text">
+            <h4>Email</h4>
+            <span>damien@2emejour.fr</span>
+          </div>
+        </a>
+        <a href="tel:+33688035121" class="modal-option phone">
+          <div class="modal-option-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div class="modal-option-text">
+            <h4>Téléphone</h4>
+            <span>06 88 03 51 21</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
